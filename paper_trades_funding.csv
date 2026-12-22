@@ -1,2 +1,3 @@
 position_id,coin,opened_utc,last_updated_utc,status,notional_usd,entry_apr,current_apr,hours_held,funding_earned_usd,fees_usd,net_pnl_usd
 VVV_20261216_0629,VVV,2026-12-16 06:29:49,2026-12-16 17:54:33,CLOSED,500.00,35.99,10.95,6,0.0375,0.9000,-0.8625
+ZEC_20261222_2153,ZEC,2026-12-22 21:53:34,2026-12-22 21:53:34,OPEN,500.00,257.77,257.77,0,0.0000,0.9000,-0.9000
